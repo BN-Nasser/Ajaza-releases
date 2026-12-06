@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "0.1.1",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.1.1/ajaza-0.1.1.apk",
-  "notes": "Smaller download."
+  "versionCode": 3,
+  "versionName": "0.1.2",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.1.2/ajaza-0.1.2.apk",
+  "notes": "Installs on 32-bit phones too."
 }
