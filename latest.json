@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.1.6/ajaza-0.1.6.apk",
-  "notes": "Periods flip by themselves, quick adjust on Home, past periods, system bar fix."
+  "versionCode": 8,
+  "versionName": "0.1.7",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.1.7/ajaza-0.1.7.apk",
+  "notes": "Editable start and end, in-app updates."
 }
