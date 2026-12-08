@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "0.2.1",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.1/ajaza-0.2.1.apk",
-  "sha256": "49e7d2602ee9b33fd7dfe11c7f2adb7afc9dc8f216a1c53c33771d516f101b01",
-  "size": 45124790,
-  "notes": "Full weekday names on Home and in the calendar."
+  "versionCode": 15,
+  "versionName": "0.2.2",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.2/ajaza-0.2.2.apk",
+  "sha256": "3c009883bd14b5b49fe4993c904bbe9d2f2ff22b7474175f40ad8621d273d8eb",
+  "size": 45126490,
+  "notes": "Reset to default button and clear adjustment display; update download keeps running when you switch screens."
 }
