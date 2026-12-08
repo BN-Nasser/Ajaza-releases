@@ -1,6 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "0.1.6",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.1.6/ajaza-0.1.6.apk",
-  "notes": "Periods flip by themselves, quick adjust on Home, past periods, system bar fix."
+  "versionCode": 13,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.0/ajaza-0.2.0.apk",
+  "sha256": "8cf6efe94b970c1afaf3d2b6802a176d68a9a2ab1ea4ecd4ac0cb0fd96b6b3ea",
+  "size": 45124234,
+  "notes": "In-app update with checksum, navigation bar fix."
 }
