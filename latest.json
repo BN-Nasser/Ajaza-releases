@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "0.2.0",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.0/ajaza-0.2.0.apk",
-  "sha256": "8cf6efe94b970c1afaf3d2b6802a176d68a9a2ab1ea4ecd4ac0cb0fd96b6b3ea",
-  "size": 45124234,
-  "notes": "In-app update with checksum, navigation bar fix."
+  "versionCode": 14,
+  "versionName": "0.2.1",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.1/ajaza-0.2.1.apk",
+  "sha256": "49e7d2602ee9b33fd7dfe11c7f2adb7afc9dc8f216a1c53c33771d516f101b01",
+  "size": 45124790,
+  "notes": "Full weekday names on Home and in the calendar."
 }
