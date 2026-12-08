@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "0.2.2",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.2/ajaza-0.2.2.apk",
-  "sha256": "3c009883bd14b5b49fe4993c904bbe9d2f2ff22b7474175f40ad8621d273d8eb",
-  "size": 45126490,
-  "notes": "Reset to default button and clear adjustment display; update download keeps running when you switch screens."
+  "versionCode": 16,
+  "versionName": "0.2.3",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.3/ajaza-0.2.3.apk",
+  "sha256": "0c4f4b41bb5d2a78732910cb4cc7925cc1727c20d72d25fd49c2e583255027dc",
+  "size": 45130558,
+  "notes": "History: current card highlighted, past cards fold into one line, tap any old card to rename it and edit its dates; arrow direction fixed."
 }
