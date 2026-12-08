@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "0.2.3",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.3/ajaza-0.2.3.apk",
-  "sha256": "0c4f4b41bb5d2a78732910cb4cc7925cc1727c20d72d25fd49c2e583255027dc",
-  "size": 45130558,
-  "notes": "History: current card highlighted, past cards fold into one line, tap any old card to rename it and edit its dates; arrow direction fixed."
+  "versionCode": 17,
+  "versionName": "0.2.4",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.4/ajaza-0.2.4.apk",
+  "sha256": "627f79d9422547276191daf9ba951fb268c3b1b900ecedf62ab99d367519d19a",
+  "size": 45136786,
+  "notes": "Update install fixed: no re-download on retry, clearer permission step; service progress shown as a percentage on Home."
 }
