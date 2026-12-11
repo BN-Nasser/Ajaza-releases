@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.2.4",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.2.4/ajaza-0.2.4.apk",
-  "sha256": "627f79d9422547276191daf9ba951fb268c3b1b900ecedf62ab99d367519d19a",
-  "size": 45136786,
-  "notes": "Update install fixed: no re-download on retry, clearer permission step; service progress shown as a percentage on Home."
+  "versionCode": 18,
+  "versionName": "0.3.0",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.0/ajaza-0.3.0.apk",
+  "sha256": "3f9c0d5e1a7e10da5184a325d9c0e1f602e8017e89f71925d419a4aae28dc086",
+  "size": 46709816,
+  "notes": "إحصائيات، تنبيهات قبل نهاية الإجازة، مشاركة الخطة وتصديرها للتقويم، نسخة احتياطية كملف، كارت رمضان، عرضيات وأذون، أنواع الإجازات، أرقام عربية، وتراجع"
 }
