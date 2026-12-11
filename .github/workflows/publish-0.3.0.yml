@@ -1,0 +1,30 @@
+name: publish-0.3.0
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify the APK
+        run: |
+          curl -sSL -o ajaza-0.3.0.apk "https://expo.dev/artifacts/eas/YbUZVvmWw5HgM10J6jt_0Ik6uA5EcLXBhaDiynEscb8.apk"
+          size=$(stat -c '%s' ajaza-0.3.0.apk)
+          if [ "$size" != "46709816" ]; then echo "size mismatch: $size"; exit 1; fi
+          echo "3f9c0d5e1a7e10da5184a325d9c0e1f602e8017e89f71925d419a4aae28dc086  ajaza-0.3.0.apk" | sha256sum -c -
+      - name: Publish the release as Latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.3.0 --draft --target main --title "v0.3.0" --notes "إحصائيات، تنبيهات قبل نهاية الإجازة، مشاركة الخطة وتصديرها للتقويم، نسخة احتياطية كملف، كارت رمضان، عرضيات وأذون، أنواع الإجازات، أرقام عربية، وتراجع" ajaza-0.3.0.apk
+          gh release edit v0.3.0 --draft=false --latest
+      - name: Point latest.json at 0.3.0
+        run: |
+          jq -n '{versionCode: 18, versionName: "0.3.0", apkUrl: "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.0/ajaza-0.3.0.apk", sha256: "3f9c0d5e1a7e10da5184a325d9c0e1f602e8017e89f71925d419a4aae28dc086", size: 46709816, notes: "إحصائيات، تنبيهات قبل نهاية الإجازة، مشاركة الخطة وتصديرها للتقويم، نسخة احتياطية كملف، كارت رمضان، عرضيات وأذون، أنواع الإجازات، أرقام عربية، وتراجع"}' > latest.json
+          git config user.name "BN-Nasser"
+          git config user.email "mohamed.bn.nasser2001@gmail.com"
+          git add latest.json
+          git commit -m "Point the updater at 0.3.0"
+          git push
