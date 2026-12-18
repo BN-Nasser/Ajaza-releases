@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.0/ajaza-0.3.0.apk",
-  "sha256": "3f9c0d5e1a7e10da5184a325d9c0e1f602e8017e89f71925d419a4aae28dc086",
-  "size": 46709816,
-  "notes": "إحصائيات، تنبيهات قبل نهاية الإجازة، مشاركة الخطة وتصديرها للتقويم، نسخة احتياطية كملف، كارت رمضان، عرضيات وأذون، أنواع الإجازات، أرقام عربية، وتراجع"
+  "versionCode": 19,
+  "versionName": "0.3.1",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.1/ajaza-0.3.1.apk",
+  "sha256": "6aa6ba3b0bbdc7d9f0bf276457556f0729a6c2e54eef004b6cd0654a7c15a9dd",
+  "size": 46720052,
+  "notes": "شريط تقدم للفترة الحالية، اختيار أي فترة خلصت ترجعها، أيقونات SVG، شكل أنضف، وعلامة مميزة لكل نوع يوم في التقويم"
 }
