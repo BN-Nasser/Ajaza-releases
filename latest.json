@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.3.1",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.1/ajaza-0.3.1.apk",
-  "sha256": "6aa6ba3b0bbdc7d9f0bf276457556f0729a6c2e54eef004b6cd0654a7c15a9dd",
-  "size": 46720052,
-  "notes": "شريط تقدم للفترة الحالية، اختيار أي فترة خلصت ترجعها، أيقونات SVG، شكل أنضف، وعلامة مميزة لكل نوع يوم في التقويم"
+  "versionCode": 20,
+  "versionName": "0.3.2",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.2/ajaza-0.3.2.apk",
+  "sha256": "fcc5de583d16fc47f4616bf478419d68c8505f4606c02db09ce147bdeaa0489f",
+  "size": 46721580,
+  "notes": "إصلاح تعديل تاريخ البداية والنهاية، رسالة واضحة لما التاريخ مش ينفع، ومراجعة كل الشاشات والأزرار"
 }
