@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "0.3.2",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.3.2/ajaza-0.3.2.apk",
-  "sha256": "fcc5de583d16fc47f4616bf478419d68c8505f4606c02db09ce147bdeaa0489f",
-  "size": 46721580,
-  "notes": "إصلاح تعديل تاريخ البداية والنهاية، رسالة واضحة لما التاريخ مش ينفع، ومراجعة كل الشاشات والأزرار"
+  "versionCode": 21,
+  "versionName": "0.4.0",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.4.0/ajaza-0.4.0.apk",
+  "sha256": "0cab1aa8fa1712cdd1de710064d94bb6984cd0fe074b4bff63ff6c23c174da79",
+  "size": 47153157,
+  "notes": "تحديث صغير من جوه التطبيق بدل تنزيل النسخة كاملة، شاشة تحديث جديدة فيها السرعة والوقت الباقي والإيقاف والاستكمال، وإصلاح تعديل تاريخ البداية والنهاية"
 }
