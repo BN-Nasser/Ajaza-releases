@@ -1,0 +1,8 @@
+{
+  "versionCode": 66,
+  "versionName": "0.9.16",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.9.16/Ajaza-0.9.16.apk",
+  "sha256": "ccdc132c806bda81cfaaa73da3379f0f85bd98f8b79f1dcd3b344f919d7f5b23",
+  "size": 33831722,
+  "notes": "Ajaza 0.9.16 (build 66): five colours per widget including both text lines, the return line follows the period by default, and the slider is now الوضوح where higher is more solid."
+}
