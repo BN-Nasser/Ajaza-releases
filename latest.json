@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.9.17",
-  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.9.17/Ajaza-0.9.17.apk",
-  "sha256": "69bed8f87ea563f9d11f02929355cf0a77f68e0cb08b03b0d5b9a19bf53772c4",
-  "size": 33831898,
-  "notes": "Ajaza 0.9.17 (build 67): the update check now reads the app's own public release repo, so updates keep working after the code repo goes private."
+  "versionCode": 68,
+  "versionName": "0.9.18",
+  "apkUrl": "https://github.com/BN-Nasser/Ajaza-releases/releases/download/v0.9.18/Ajaza-0.9.18.apk",
+  "sha256": "ba4ac4a0f445ed2d4d4180301748c7b377c9fcbd053f9d34febb83380ea4636d",
+  "size": 33842722,
+  "notes": "Ajaza 0.9.18 (build 68): the dial's figure now reads 40% instead of %40."
 }
